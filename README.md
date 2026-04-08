@@ -21,7 +21,18 @@
 ## 🚀 طريقة التشغيل محلياً
 
 1. **تحميل المشروع:**
-   ```bash
+```bash
    git clone https://github.com
    cd YOUR_REPO_NAME
-   
+   ## 🚀 طريقة التشغيل (Setup)
+
+1. **نسخ المشروع:**
+   `git clone https://github.com`
+2. **تثبيت المتطلبات:**
+   `pip install -r requirements.txt`
+3. **تشغيل السيرفر المحلي:**
+   `python app.py`
+
+---
+**تم التطوير بكل فخر لدعم الابتكار البرمجي! 💡**
+
